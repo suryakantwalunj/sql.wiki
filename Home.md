@@ -4,3 +4,8 @@
 https://www.sqlstyle.guide/
 https://www.sisense.com/blog/sql-query-order-of-operations/
 
+
+### Online Course
+[#khanacademy](https://www.khanacademy.org/computing/computer-programming/sql)
+[#learnsql.com](https://learnsql.com/)
+
