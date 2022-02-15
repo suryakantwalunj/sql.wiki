@@ -10,5 +10,5 @@ https://www.sisense.com/blog/sql-query-order-of-operations/
 [#learnsql.com](https://learnsql.com/)
 
 ### SQL Questions
-[#Questions](https://www.sqlbot.co/blog/sql-interview-questions)
+[#13Questions](https://www.sqlbot.co/blog/sql-interview-questions)
 
