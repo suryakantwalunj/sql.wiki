@@ -9,3 +9,6 @@ https://www.sisense.com/blog/sql-query-order-of-operations/
 [#khanacademy](https://www.khanacademy.org/computing/computer-programming/sql)
 [#learnsql.com](https://learnsql.com/)
 
+### SQL Questions
+[#Questions](https://www.sqlbot.co/blog/sql-interview-questions)
+
